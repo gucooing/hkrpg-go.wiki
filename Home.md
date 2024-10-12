@@ -1,5 +1,14 @@
 ![hkrpg-go](https://socialify.git.ci/gucooing/hkrpg-go/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Auto)
+
+<div align="center">
+<table>
+<td valign="center"><a href="README.md"><img src="https://github.com/twitter/twemoji/blob/master/assets/svg/1f1fa-1f1f8.svg" width="16"/> English</td>
  
+<td valign="center"><a href="docs/README_zh-CN.md"><img src="https://em-content.zobj.net/thumbs/120/twitter/351/flag-china_1f1e8-1f1f3.png" width="16"/> 简中</td>
+</td>
+</table>
+</div>
+
 # **欢迎加入我们的 [Discord](https://discord.gg/222yVp6pUq)**
 
 ## 朋友要复出了，可以关注一下 [hk4e-dmca](https://github.com/flswld/hk4e-go)
