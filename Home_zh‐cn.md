@@ -16,10 +16,10 @@
 # 请不要在生产环境中使用
 
 ### 文档：
-* [简易教程](./tutorial/zh-CN.md)
-* [config解析](./conf/zh-CN.md)
-* [api使用方法](./command/zh-CN.md)
-* [详细完善内容](./progress/zh-CN.md)
+* [简易教程](https://github.com/gucooing/hkrpg-go/wiki/tutorial_zh%E2%80%90cn)
+* [config解析](https://github.com/gucooing/hkrpg-go/wiki/conf_zh%E2%80%90cn)
+* [api使用方法](https://github.com/gucooing/hkrpg-go/wiki/command_zh%E2%80%90cn)
+* [详细完善内容](https://github.com/gucooing/hkrpg-go/wiki/progress_zh%E2%80%90cn)
 
 ### 注：
 * 如果你想帮助此项目，欢迎提交
