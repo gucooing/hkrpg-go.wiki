@@ -16,10 +16,10 @@
 ## Please don't use it in a production environment
 
 ### Documentation:
-* [easy-tutorial](./docs/tutorial/EN.md)
-* [config parsing](./docs/conf/EN.md)
-* [api usage](./docs/command/EN.md)
-* [Details](./docs/progress/EN.md)
+* [easy-tutorial](https://github.com/gucooing/hkrpg-go/wiki/tutorial)
+* [config parsing](https://github.com/gucooing/hkrpg-go/wiki/conf)
+* [api usage](https://github.com/gucooing/hkrpg-go/wiki/command)
+* [Details](https://github.com/gucooing/hkrpg-go/wiki/progress)
 
 ### Notes:
 * If you want to help with this project, feel free to submit it.
